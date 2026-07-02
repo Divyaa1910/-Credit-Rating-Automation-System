@@ -1,0 +1,57 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+
+venv/
+.venv/
+env/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Logs
+
+logs/
+*.log
+
+# Downloads
+
+downloads/
+
+# Generated Reports
+
+output/
+*.xlsx
+*.csv
+
+# Environment Variables
+
+.env
+.env.*
+
+# Operating System
+
+.DS_Store
+Thumbs.db
+
+# Python Build Files
+
+build/
+dist/
+*.egg-info/
+
+# Cache
+
+.pytest_cache/
+.mypy_cache/
